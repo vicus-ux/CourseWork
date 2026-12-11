@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Информация — Свято-Боголюбский монастырь</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles/style.css">
+  <script src="scripts/common.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-container">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Логотип">
+      </a>
+      <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="gallery.html" class="nav-link">Галерея</a>
+        <a href="information.html" class="nav-link active">Информация</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap">
+
+        <article class="info-block card">
+          <h1>О монастыре</h1>
+
+          <p class="text-block">Свято-Боголюбский женский монастырь — один из древнейших монастырей России, основанный в XII веке князем Андреем Боголюбским. За свою более чем 800-летнюю историю обитель пережила множество испытаний: разрушения во время монгольского нашествия, пожары, закрытие в советское время. Несмотря на это, монастырь сохранил уникальные памятники архитектуры и духовные традиции.</p>
+
+          <p class="text-block">Особую роль в истории монастыря сыграла <strong>Боголюбская икона Божией Матери</strong> — одна из древнейших икон Руси. По преданию, икона была написана в XII веке и явилась князю Андрею Боголюбскому. Икона считается чудотворной и почитается православными христианами по всей России.</p>
+
+          <p class="text-block">В 1992 году ЮНЕСКО включило белокаменные памятники Владимира и Суздаля, включая церковь Покрова на Нерли, в список Всемирного культурного наследия. Это признало уникальную ценность архитектуры Боголюбова для мировой культуры.</p>
+
+          <h2>Современное состояние</h2>
+
+          <p class="text-block">Сегодня Свято-Боголюбский монастырь — действующая женская обитель Владимирской епархии Русской Православной Церкви. В монастыре проживает около ста монахинь и послушниц. Ежедневно совершаются богослужения, работают воскресная школа, библиотека и мастерские.</p>
+
+          <p class="text-block">Монастырь является важным центром паломничества. Ежегодно тысячи верующих посещают обитель, чтобы приложиться к Боголюбской иконе и осмотреть древние храмы. Особое событие — крестный ход 1 июля из Владимира в Боголюбово, собирающий тысячи участников.</p>
+
+          <p class="text-block">Реставрационные работы в монастыре продолжаются. Восстановлены многие храмы и постройки, благоустроена территория. Монастырь активно развивается, сохраняя древние традиции и привлекая новых насельниц.</p>
+
+          <h2>Памятники ансамбля</h2>
+
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr><th>Объект</th><th>Время</th><th>Примечание</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Лестничная башня и переход</td><td>1158–1165</td><td>Уцелевшие фрагменты белокаменного дворца Андрея Боголюбского</td></tr>
+                <tr><td>Церковь Покрова на Нерли</td><td>1165</td><td>Входит в список ЮНЕСКО «Белокаменные памятники Владимира и Суздаля»</td></tr>
+                <tr><td>Рождественский собор</td><td>1751–1758</td><td>Перестроен после обрушения 1722 года</td></tr>
+                <tr><td>Надвратная колокольня</td><td>1841</td><td>Въезд в монастырь</td></tr>
+                <tr><td>Боголюбский собор</td><td>1855–1866</td><td>Архитектор К. А. Тон</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>Технологии</h2>
+          <p class="text-block">HTML5 (семантическая разметка), 
+            CSS3 (Grid, Flexbox, адаптивность), JavaScript (ванильный,
+             без библиотек). Реализованы Video API и Audio API для 
+             управления медиа, LocalStorage для сохранения данных
+              формы, таймер обратного отсчёта на JavaScript.</p>
+
+          <h2>Источники</h2>
+
+          <ol>
+            <li>Свято-Боголюбский монастырь — sobory.ru</li>
+            <li>Боголюбский женский монастырь Рождества Богородицы — Азбука веры</li>
+            <li>Лестничная башня в Боголюбове — tourism33.ru</li>
+          </ol>
+        </article>
+
+        <section class="info-block card">
+          <h2>Обратная связь</h2>
+          <form id="feedback-form" novalidate>
+            <div class="form-group">
+              <label for="name">Ваше имя</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Сообщение</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn">Отправить</button>
+            <p id="form-message" class="form-message"></p>
+          </form>
+        </section>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <p>Дубских Виктория, 26-ИСТ-1-2, 2026</p>
+  </footer>
+</body>
+</html>

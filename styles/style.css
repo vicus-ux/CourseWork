@@ -1,0 +1,573 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4ff;
+  color: #0d1b3a;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: #2b1fa3;
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* хэдер */
+.site-header {
+  background-color: white;
+  padding: 15px 0;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-link {
+  color: #0d1b3a;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #2b1fa3;
+}
+
+/* кнопка для меню телефона */
+.nav-toggle {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.section {
+  padding: 50px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #2b1fa3;
+}
+
+/* тени чтобы не сливалось */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+  overflow: hidden;
+}
+
+/* кнопки */
+.btn {
+  display: inline-block;
+  background: #2b1fa3;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 20px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #1f1678;
+}
+
+.btn-secondary {
+  background: #3a4f8a;
+}
+
+.btn-secondary:hover {
+  background: #2a3d70;
+}
+
+.btn-stop {
+  background: #666;
+}
+
+.btn-stop:hover {
+  background: #444;
+}
+
+/* главная */
+.hero {
+  padding: 40px 0;
+}
+
+.hero-grid {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.hero-image {
+  flex: 1;
+}
+
+.hero-image img {
+  border-radius: 8px;
+}
+
+/* 3 карточки с датами */
+.dates-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.date-card {
+  text-align: center;
+}
+
+.date-num {
+  display: block;
+  font-size: 40px;
+  font-weight: bold;
+  color: #2b1fa3;
+  margin-bottom: 10px;
+}
+
+/* таблица */
+.table-scroll {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.data-table th,
+.data-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border: 1px solid #ccc;
+}
+
+.data-table th {
+  background: #3a4f8a;
+  color: white;
+  font-weight: bold;
+}
+
+.data-table td:first-child {
+  font-weight: bold;
+  color: #2b1fa3;
+}
+
+/* видео */
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+}
+
+.video-wrapper video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+}
+
+.video-controls {
+  text-align: center;
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.video-caption {
+  text-align: center;
+  margin-top: 10px;
+  color: #2c3e66;
+  font-size: 14px;
+}
+
+.video-time {
+  text-align: center;
+  margin-top: 8px;
+  color: #2b1fa3;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* аудио плеер */
+.audio-player {
+  width: 100%;
+  padding: 20px;
+  background: #f5f7ff;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.audio-player audio {
+  width: 100%;
+  max-width: 600px;
+  height: 50px;
+}
+
+.audio-controls {
+  text-align: center;
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.audio-caption {
+  text-align: center;
+  margin-top: 10px;
+  color: #2c3e66;
+  font-size: 14px;
+}
+
+.audio-time {
+  text-align: center;
+  margin-top: 8px;
+  color: #2b1fa3;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* галерея фотографий */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #ddd;
+  border: none;
+  padding: 0;
+  font: inherit;
+  text-align: left;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.gallery-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(13, 27, 58, 0.8);
+  color: white;
+  padding: 10px;
+  font-size: 14px;
+}
+
+/* модал */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.85);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal img {
+  max-width: 90%;
+  max-height: 80vh;
+}
+
+.modal-caption {
+  color: white;
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+/* информация */
+.info-block h1 {
+  font-size: 30px;
+  color: #2b1fa3;
+  margin-bottom: 20px;
+}
+
+.info-block h2 {
+  font-size: 24px;
+  color: #2b1fa3;
+  margin: 25px 0 12px;
+}
+
+.info-block h3 {
+  font-size: 18px;
+  margin: 20px 0 10px;
+}
+
+.info-block p {
+  color: #2c3e66;
+  margin-bottom: 12px;
+}
+
+.info-block ul,
+.info-block ol {
+  margin: 0 0 14px 22px;
+  color: #2c3e66;
+}
+
+.info-block li {
+  margin-bottom: 6px;
+}
+
+/* текст и блоки */
+.text-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.text-block {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #2c3e66;
+  margin-bottom: 20px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.monument-item {
+  margin-bottom: 30px;
+}
+
+.monument-title {
+  font-size: 20px;
+  color: #2b1fa3;
+  margin-bottom: 10px;
+}
+
+.geo-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #2c3e66;
+  margin-bottom: 20px;
+}
+
+/* карта */
+.map-box {
+  max-width: 900px;
+  margin: 0 auto;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.map-frame {
+  border: 0;
+  width: 100%;
+  height: 450px;
+}
+
+.map-link-container {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.map-link {
+  color: #2b1fa3;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* таймер */
+.countdown {
+  font-size: 48px;
+  font-weight: bold;
+  color: #2b1fa3;
+  margin: 20px 0;
+}
+
+/* форма обратной связи */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #0d1b3a;
+  font-size: 16px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2b1fa3;
+}
+
+.form-group input.invalid,
+.form-group textarea.invalid {
+  border-color: #e74c3c;
+  background: #fff5f5;
+}
+
+.form-message {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+.form-message.ok {
+  color: #27ae60;
+  background: #e8f8f0;
+  border-left: 4px solid #27ae60;
+}
+
+.form-message.error {
+  color: #e74c3c;
+  background: #fdecea;
+  border-left: 4px solid #e74c3c;
+}
+
+/* футер */
+.main-footer {
+  background: #0d1b3a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+.section-white {
+  background: white;
+}
+
+/* телефон */
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: white;
+    flex-direction: column;
+    padding: 20px;
+    border-bottom: 2px solid #e0e0e0;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .hero-grid {
+    flex-direction: column;
+  }
+
+  .dates-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}

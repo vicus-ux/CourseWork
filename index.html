@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Свято-Боголюбский женский монастырь — Главная</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles/style.css">
+  <script src="scripts/common.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-container">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Логотип">
+      </a>
+      <button type="button" class="nav-toggle" onclick="toggleMenu()">☰</button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link active">Главная</a>
+        <a href="gallery.html" class="nav-link">Галерея</a>
+        <a href="information.html" class="nav-link">Информация</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>Свято-Боголюбский женский монастырь</h1>
+          <div class="hero-actions">
+            <a href="gallery.html" class="btn">Галерея</a>
+            <a href="#history" class="btn">История</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="img/photo_main.jpg" alt="Свято-Боголюбский монастырь">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap dates-grid">
+        <article class="date-card card">
+          <span class="date-num">1158</span>
+          <p>Князь Андрей Боголюбский закладывает город-резиденцию Боголюбово</p>
+        </article>
+        <article class="date-card card">
+          <span class="date-num">1174</span>
+          <p>В ночь с 28 на 29 июня князь убит заговорщиками в собственном замке</p>
+        </article>
+        <article class="date-card card">
+          <span class="date-num">1866</span>
+          <p>Построен Боголюбский собор — один из крупнейших храмов Центральной России</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="history">
+      <div class="wrap">
+        <h2 class="section-title">Хронология существования храма</h2>
+        <div class="card table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr><th>Год</th><th>Событие</th><th>Пояснение</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1158–1165</td><td>Строительство замка</td><td>Белокаменные палаты, стены и дворцовая церковь</td></tr>
+              <tr><td>1165</td><td>Церковь Покрова на Нерли</td><td>Одноглавый белокаменный храм</td></tr>
+              <tr><td>1174</td><td>Гибель князя</td><td>Андрей Боголюбский убит заговорщиками</td></tr>
+              <tr><td>1722</td><td>Обрушение собора</td><td>После расширения окон рухнул Рождественский собор</td></tr>
+              <tr><td>1751–1758</td><td>Новый Рождественский собор</td><td>Перестроен с элементами барокко</td></tr>
+              <tr><td>1841</td><td>Надвратная колокольня</td><td>Построена на въезде в монастырь</td></tr>
+              <tr><td>1855–1866</td><td>Боголюбский собор</td><td>Пятиглавый собор, архитектор К. А. Тон</td></tr>
+              <tr><td>1922</td><td>Закрытие монастыря</td><td>Обитель закрыли, позднее здесь был музей</td></tr>
+              <tr><td>Сегодня</td><td>Действующий монастырь</td><td>Ежегодно 1 июля из Владимира идёт крестный ход</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="wrap">
+        <h2 class="section-title">География места</h2>
+        <div class="text-container">
+          <p class="geo-text">Свято-Боголюбский монастырь расположен в посёлке Боголюбово Суздальского района Владимирской области, в 10 километрах к северо-востоку от Владимира. Обитель стоит на левом берегу реки Нерли, неподалёку от места её впадения в Клязьму.</p>
+          <p class="geo-text">Координаты монастыря: <strong>56.1966° с.ш., 40.5371° в.д.</strong></p>
+        </div>
+
+        <div class="map-box">
+          <iframe class="map-frame" src="https://maps.google.com/maps?q=56.1966,40.5371&t=&z=16&ie=UTF8&iwloc=&output=embed" allowfullscreen loading="lazy"></iframe>
+        </div>
+
+        <p class="map-link-container">
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=56.1966,40.5371" target="_blank">Открыть в Google Maps</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="wrap">
+        <h2 class="section-title">До крестного хода осталось</h2>
+        <div class="card text-center">
+          <div id="countdown" class="countdown">Загрузка</div>
+          <p class="text-block">Ежегодно 1 июля из Владимира в Боголюбово совершается крестный ход</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <p>Дубских Виктория, 26-ИСТ-1-2, 2026</p>
+  </footer>
+</body>
+</html>

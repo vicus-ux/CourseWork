@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея — Свято-Боголюбский монастырь</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles/style.css">
+  <script src="scripts/common.js" defer></script>
+  <script src="scripts/gallery.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-container">
+      <a href="index.html" class="logo"><img src="img/logo.png" alt="Логотип"></a>
+      <button type="button" class="nav-toggle" onclick="toggleMenu()" aria-label="Меню" aria-expanded="false">☰</button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="gallery.html" class="nav-link active">Галерея</a>
+        <a href="information.html" class="nav-link">Информация</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <h1 class="section-title">Видео о монастыре</h1>
+        <div class="card">
+          <div class="video-wrapper">
+            <video id="mainVideo" controls preload="metadata" poster="img/photo_main.jpg">
+              <source src="video/temple.mp4" type="video/mp4">
+              Ваш браузер не поддерживает видео.
+            </video>
+          </div>
+          <div class="video-controls">
+            <button type="button" class="btn btn-secondary" onclick="videoRewind()">⏮ −5 сек</button>
+            <button type="button" class="btn" id="playPauseBtn" onclick="videoPlayPause()">▶ Играть</button>
+            <button type="button" class="btn btn-secondary" onclick="videoForward()">+5 сек ⏭</button>
+            <button type="button" class="btn btn-stop" onclick="videoStop()">⏹ Стоп</button>
+          </div>
+          <p class="video-caption">Управление видео через Video API</p>
+          <p id="video-time" class="video-time">0:00 / 0:00</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">Аудио о монастыре</h2>
+        <div class="card">
+          <div class="audio-player">
+            <audio id="mainAudio" controls preload="metadata">
+              <source src="music/ring.mp3" type="audio/mpeg">
+              Ваш браузер не поддерживает аудио.
+            </audio>
+          </div>
+          <div class="audio-controls">
+            <button type="button" class="btn btn-secondary" onclick="audioRewind()">⏮ −5 сек</button>
+            <button type="button" class="btn" id="audioPlayPauseBtn" onclick="audioPlayPause()">▶ Слушать</button>
+            <button type="button" class="btn btn-secondary" onclick="audioForward()">+5 сек ⏭</button>
+            <button type="button" class="btn btn-stop" onclick="audioStop()">⏹ Стоп</button>
+          </div>
+          <p class="audio-caption">Управление аудио через Audio API</p>
+          <p id="audio-time" class="audio-time">0:00 / 0:00</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">Фотографии храма</h2>
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item" onclick="openModal('img/bogolyubovo.jpg', 'Боголюбский собор')">
+            <img src="img/bogolyubovo.jpg" alt="Боголюбский собор" loading="lazy">
+            <span class="gallery-caption">Боголюбский собор</span>
+          </button>
+          <button type="button" class="gallery-item" onclick="openModal('img/sobor_rozhd.jpg', 'Рождественский собор')">
+            <img src="img/sobor_rozhd.jpg" alt="Рождественский собор" loading="lazy">
+            <span class="gallery-caption">Рождественский собор</span>
+          </button>
+          <button type="button" class="gallery-item" onclick="openModal('img/lestn.jpg', 'Лестничная башня')">
+            <img src="img/lestn.jpg" alt="Лестничная башня" loading="lazy">
+            <span class="gallery-caption">Лестничная башня</span>
+          </button>
+          <button type="button" class="gallery-item" onclick="openModal('img/nadvr.jpg', 'Надвратная колокольня')">
+            <img src="img/nadvr.jpg" alt="Надвратная колокольня" loading="lazy">
+            <span class="gallery-caption">Надвратная колокольня</span>
+          </button>
+          <button type="button" class="gallery-item" onclick="openModal('img/pokrova.jpg', 'Церковь Покрова на Нерли')">
+            <img src="img/pokrova.jpg" alt="Церковь Покрова на Нерли" loading="lazy">
+            <span class="gallery-caption">Церковь Покрова на Нерли</span>
+          </button>
+          <button type="button" class="gallery-item" onclick="openModal('img/view.jpg', 'Вид с воздуха')">
+            <img src="img/view.jpg" alt="Вид с воздуха" loading="lazy">
+            <span class="gallery-caption">Вид с воздуха</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true">
+    <button type="button" class="modal-close" onclick="closeModal()" aria-label="Закрыть">×</button>
+    <img id="modalImg" src="" alt="">
+    <div class="modal-caption" id="modalCaption"></div>
+  </div>
+
+  <footer class="main-footer">
+    <p>Дубских Виктория, 26-ИСТ-1-2, 2026</p>
+  </footer>
+</body>
+</html>
